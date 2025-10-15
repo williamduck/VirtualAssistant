@@ -1,0 +1,17 @@
+# core
+langchain>=0.2.0
+langgraph>=0.2.0
+openai>=1.40.0
+
+# io
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+
+# aws
+boto3>=1.34.0
+
+# slack
+slack-bolt>=1.19.0
+
+# optional (parsing / feeds)
+feedparser>=6.0.11
